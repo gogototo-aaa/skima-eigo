@@ -568,7 +568,7 @@ function say(text, rate) {
   if (ttsApi) { return ttsApi.speak(text, {rate: Math.max(0.7, Math.min(1.5, rate)), language: 'en'}).catch(() => {}); }
   if (synthOk) {
     try {
-      speechSynthesis.cancel();
+      if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'en-US'; u.rate = rate;
       speechSynthesis.speak(u);
@@ -843,7 +843,8 @@ function showQuestion() {
         save();
       }
       L.ui.xp.textContent = '+' + L.xp;
-      if (ok && S.autoplay !== false && q.speech && canSpeak()) setTimeout(() => say(q.speech, 1), 350);
+      /* iPhoneは、タップした直後でないと読み上げが止められることがある。待たずに、その場で始める */
+      if (ok && S.autoplay !== false && q.speech && canSpeak()) say(q.speech, 1);
       const next = h('button', {class: 'btn', type: 'button', onclick: () => {
         stopSpeech();
         L.queue.shift();
