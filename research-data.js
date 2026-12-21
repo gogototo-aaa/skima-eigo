@@ -1,4 +1,5 @@
 /* 研究英単語のデータ。修論英語表現集（統合版）の4章の表と付録から作成。
+   複合材料英語表現集（原典抽出500, rm501〜rm1000）を追加。
    cloze: 例文の穴埋め / mean: 英語と日本語の対応（4章の500表現）/ reph: 付録Bの言い換え */
 window.RESEARCH = {
  "cats": [
@@ -66,6 +67,66 @@ window.RESEARCH = {
    "k": "figure",
    "label": "図表・キャプション",
    "sub": "4-11"
+  },
+  {
+   "k": "cm1",
+   "label": "繊維・強化材・織物",
+   "sub": "複合材料 C-1"
+  },
+  {
+   "k": "cm2",
+   "label": "マトリックス樹脂・硬化・環境",
+   "sub": "複合材料 C-2"
+  },
+  {
+   "k": "cm3",
+   "label": "成形・製造プロセス",
+   "sub": "複合材料 C-3"
+  },
+  {
+   "k": "cm4",
+   "label": "積層板・積層理論・弾性",
+   "sub": "複合材料 C-4"
+  },
+  {
+   "k": "cm5",
+   "label": "強度・破壊基準・信頼性",
+   "sub": "複合材料 C-5"
+  },
+  {
+   "k": "cm6",
+   "label": "損傷・破壊靭性・疲労・衝撃",
+   "sub": "複合材料 C-6"
+  },
+  {
+   "k": "cm7",
+   "label": "界面・微視力学・熱特性",
+   "sub": "複合材料 C-7"
+  },
+  {
+   "k": "cm8",
+   "label": "接合・補修",
+   "sub": "複合材料 C-8"
+  },
+  {
+   "k": "cm9",
+   "label": "試験・検査・品質管理",
+   "sub": "複合材料 C-9"
+  },
+  {
+   "k": "cm10",
+   "label": "金属基・セラミックス基・炭素基複合材料",
+   "sub": "複合材料 C-10"
+  },
+  {
+   "k": "cm11",
+   "label": "設計・構造・認証",
+   "sub": "複合材料 C-11"
+  },
+  {
+   "k": "cm12",
+   "label": "論文で使える定型連語",
+   "sub": "複合材料 C-12"
   },
   {
    "k": "append",
@@ -4685,6 +4746,3006 @@ window.RESEARCH = {
    "c": "figure",
    "e": "key features highlighted in [X]",
    "j": "[X]で強調した主な特徴"
+  },
+  {
+   "id": "rm501",
+   "c": "cm1",
+   "e": "carbon fibers",
+   "j": "炭素繊維"
+  },
+  {
+   "id": "rm502",
+   "c": "cm1",
+   "e": "glass fibers",
+   "j": "ガラス繊維"
+  },
+  {
+   "id": "rm503",
+   "c": "cm1",
+   "e": "aramid fibers",
+   "j": "アラミド繊維"
+  },
+  {
+   "id": "rm504",
+   "c": "cm1",
+   "e": "graphite fibers",
+   "j": "黒鉛繊維"
+  },
+  {
+   "id": "rm505",
+   "c": "cm1",
+   "e": "silicon carbide fibers",
+   "j": "炭化ケイ素繊維"
+  },
+  {
+   "id": "rm506",
+   "c": "cm1",
+   "e": "reinforcing fibers",
+   "j": "強化繊維"
+  },
+  {
+   "id": "rm507",
+   "c": "cm1",
+   "e": "continuous fibers",
+   "j": "連続繊維"
+  },
+  {
+   "id": "rm508",
+   "c": "cm1",
+   "e": "chopped fibers",
+   "j": "短繊維（チョップド繊維）"
+  },
+  {
+   "id": "rm509",
+   "c": "cm1",
+   "e": "chopped strand mat",
+   "j": "チョップドストランドマット"
+  },
+  {
+   "id": "rm510",
+   "c": "cm1",
+   "e": "discontinuous-fiber composites",
+   "j": "不連続繊維複合材料"
+  },
+  {
+   "id": "rm511",
+   "c": "cm1",
+   "e": "continuous-fiber composites",
+   "j": "連続繊維複合材料"
+  },
+  {
+   "id": "rm512",
+   "c": "cm1",
+   "e": "short-fiber composites",
+   "j": "短繊維複合材料"
+  },
+  {
+   "id": "rm513",
+   "c": "cm1",
+   "e": "fiber length",
+   "j": "繊維長"
+  },
+  {
+   "id": "rm514",
+   "c": "cm1",
+   "e": "fiber diameter",
+   "j": "繊維径"
+  },
+  {
+   "id": "rm515",
+   "c": "cm1",
+   "e": "fiber content",
+   "j": "繊維含有率"
+  },
+  {
+   "id": "rm516",
+   "c": "cm1",
+   "e": "fiber direction",
+   "j": "繊維方向"
+  },
+  {
+   "id": "rm517",
+   "c": "cm1",
+   "e": "fiber axis",
+   "j": "繊維軸"
+  },
+  {
+   "id": "rm518",
+   "c": "cm1",
+   "e": "fiber strength",
+   "j": "繊維強度"
+  },
+  {
+   "id": "rm519",
+   "c": "cm1",
+   "e": "fiber breakage",
+   "j": "繊維破断"
+  },
+  {
+   "id": "rm520",
+   "c": "cm1",
+   "e": "fiber failure",
+   "j": "繊維の破壊"
+  },
+  {
+   "id": "rm521",
+   "c": "cm1",
+   "e": "fiber areal weight",
+   "j": "繊維目付"
+  },
+  {
+   "id": "rm522",
+   "c": "cm1",
+   "e": "fiber bed",
+   "j": "繊維層（ファイバーベッド）"
+  },
+  {
+   "id": "rm523",
+   "c": "cm1",
+   "e": "critical fiber length",
+   "j": "臨界繊維長"
+  },
+  {
+   "id": "rm524",
+   "c": "cm1",
+   "e": "woven fabrics",
+   "j": "織物"
+  },
+  {
+   "id": "rm525",
+   "c": "cm1",
+   "e": "woven cloth",
+   "j": "織布"
+  },
+  {
+   "id": "rm526",
+   "c": "cm1",
+   "e": "glass cloth",
+   "j": "ガラスクロス"
+  },
+  {
+   "id": "rm527",
+   "c": "cm1",
+   "e": "glass mat",
+   "j": "ガラスマット"
+  },
+  {
+   "id": "rm528",
+   "c": "cm1",
+   "e": "warp yarns",
+   "j": "経糸"
+  },
+  {
+   "id": "rm529",
+   "c": "cm1",
+   "e": "fill yarns",
+   "j": "緯糸"
+  },
+  {
+   "id": "rm530",
+   "c": "cm1",
+   "e": "tow sizes",
+   "j": "トウの太さ"
+  },
+  {
+   "id": "rm531",
+   "c": "cm1",
+   "e": "unidirectional tape",
+   "j": "一方向テープ"
+  },
+  {
+   "id": "rm532",
+   "c": "cm1",
+   "e": "high strength and stiffness",
+   "j": "高強度・高剛性"
+  },
+  {
+   "id": "rm533",
+   "c": "cm1",
+   "e": "specific strength and stiffness",
+   "j": "比強度・比剛性"
+  },
+  {
+   "id": "rm534",
+   "c": "cm1",
+   "e": "hybrid composites",
+   "j": "ハイブリッド複合材料"
+  },
+  {
+   "id": "rm535",
+   "c": "cm1",
+   "e": "hybrid laminates",
+   "j": "ハイブリッド積層板"
+  },
+  {
+   "id": "rm536",
+   "c": "cm1",
+   "e": "reinforced plastics",
+   "j": "強化プラスチック"
+  },
+  {
+   "id": "rm537",
+   "c": "cm1",
+   "e": "reinforcing filaments",
+   "j": "強化フィラメント"
+  },
+  {
+   "id": "rm538",
+   "c": "cm1",
+   "e": "fiber composites",
+   "j": "繊維複合材料"
+  },
+  {
+   "id": "rm539",
+   "c": "cm1",
+   "e": "carbon fiber composites",
+   "j": "炭素繊維複合材料"
+  },
+  {
+   "id": "rm540",
+   "c": "cm1",
+   "e": "glass fiber composites",
+   "j": "ガラス繊維複合材料"
+  },
+  {
+   "id": "rm541",
+   "c": "cm1",
+   "e": "aramid fiber composites",
+   "j": "アラミド繊維複合材料"
+  },
+  {
+   "id": "rm542",
+   "c": "cm1",
+   "e": "ultra-high molecular weight polyethylene",
+   "j": "超高分子量ポリエチレン"
+  },
+  {
+   "id": "rm543",
+   "c": "cm1",
+   "e": "bundles of fibres",
+   "j": "繊維束"
+  },
+  {
+   "id": "rm544",
+   "c": "cm2",
+   "e": "matrix resin systems",
+   "j": "マトリックス樹脂系"
+  },
+  {
+   "id": "rm545",
+   "c": "cm2",
+   "e": "epoxy resins",
+   "j": "エポキシ樹脂"
+  },
+  {
+   "id": "rm546",
+   "c": "cm2",
+   "e": "vinyl esters",
+   "j": "ビニルエステル"
+  },
+  {
+   "id": "rm547",
+   "c": "cm2",
+   "e": "polyester resins",
+   "j": "ポリエステル樹脂"
+  },
+  {
+   "id": "rm548",
+   "c": "cm2",
+   "e": "phenolic resins",
+   "j": "フェノール樹脂"
+  },
+  {
+   "id": "rm549",
+   "c": "cm2",
+   "e": "cyanate esters",
+   "j": "シアネートエステル"
+  },
+  {
+   "id": "rm550",
+   "c": "cm2",
+   "e": "thermoset resins",
+   "j": "熱硬化性樹脂"
+  },
+  {
+   "id": "rm551",
+   "c": "cm2",
+   "e": "thermoset composites",
+   "j": "熱硬化性樹脂複合材料"
+  },
+  {
+   "id": "rm552",
+   "c": "cm2",
+   "e": "thermoplastic composites",
+   "j": "熱可塑性樹脂複合材料"
+  },
+  {
+   "id": "rm553",
+   "c": "cm2",
+   "e": "polymer matrix composites",
+   "j": "高分子基複合材料"
+  },
+  {
+   "id": "rm554",
+   "c": "cm2",
+   "e": "glass transition temperature",
+   "j": "ガラス転移温度"
+  },
+  {
+   "id": "rm555",
+   "c": "cm2",
+   "e": "cured glass transition temperature",
+   "j": "硬化後のガラス転移温度"
+  },
+  {
+   "id": "rm556",
+   "c": "cm2",
+   "e": "degree of cure",
+   "j": "硬化度"
+  },
+  {
+   "id": "rm557",
+   "c": "cm2",
+   "e": "cure cycle",
+   "j": "硬化サイクル"
+  },
+  {
+   "id": "rm558",
+   "c": "cm2",
+   "e": "cure temperature",
+   "j": "硬化温度"
+  },
+  {
+   "id": "rm559",
+   "c": "cm2",
+   "e": "curing agents",
+   "j": "硬化剤"
+  },
+  {
+   "id": "rm560",
+   "c": "cm2",
+   "e": "condensation curing systems",
+   "j": "縮合硬化系"
+  },
+  {
+   "id": "rm561",
+   "c": "cm2",
+   "e": "heat of reaction",
+   "j": "反応熱"
+  },
+  {
+   "id": "rm562",
+   "c": "cm2",
+   "e": "molecular weight",
+   "j": "分子量"
+  },
+  {
+   "id": "rm563",
+   "c": "cm2",
+   "e": "low molecular weight",
+   "j": "低分子量"
+  },
+  {
+   "id": "rm564",
+   "c": "cm2",
+   "e": "high molecular weight",
+   "j": "高分子量"
+  },
+  {
+   "id": "rm565",
+   "c": "cm2",
+   "e": "crosslink density",
+   "j": "架橋密度"
+  },
+  {
+   "id": "rm566",
+   "c": "cm2",
+   "e": "highly crosslinked",
+   "j": "高度に架橋した"
+  },
+  {
+   "id": "rm567",
+   "c": "cm2",
+   "e": "polymer chains",
+   "j": "高分子鎖"
+  },
+  {
+   "id": "rm568",
+   "c": "cm2",
+   "e": "neat resin",
+   "j": "樹脂単体"
+  },
+  {
+   "id": "rm569",
+   "c": "cm2",
+   "e": "resin content",
+   "j": "樹脂含有率"
+  },
+  {
+   "id": "rm570",
+   "c": "cm2",
+   "e": "net resin content",
+   "j": "正味樹脂含有率"
+  },
+  {
+   "id": "rm571",
+   "c": "cm2",
+   "e": "resin viscosity",
+   "j": "樹脂粘度"
+  },
+  {
+   "id": "rm572",
+   "c": "cm2",
+   "e": "low viscosity",
+   "j": "低粘度"
+  },
+  {
+   "id": "rm573",
+   "c": "cm2",
+   "e": "resin flow",
+   "j": "樹脂流動"
+  },
+  {
+   "id": "rm574",
+   "c": "cm2",
+   "e": "resin pressure",
+   "j": "樹脂圧力"
+  },
+  {
+   "id": "rm575",
+   "c": "cm2",
+   "e": "hydrostatic resin pressure",
+   "j": "静水樹脂圧"
+  },
+  {
+   "id": "rm576",
+   "c": "cm2",
+   "e": "pot life",
+   "j": "ポットライフ"
+  },
+  {
+   "id": "rm577",
+   "c": "cm2",
+   "e": "shelf life",
+   "j": "保存期間"
+  },
+  {
+   "id": "rm578",
+   "c": "cm2",
+   "e": "working life",
+   "j": "可使時間"
+  },
+  {
+   "id": "rm579",
+   "c": "cm2",
+   "e": "heat-up rate",
+   "j": "昇温速度"
+  },
+  {
+   "id": "rm580",
+   "c": "cm2",
+   "e": "cure at room temperature",
+   "j": "室温での硬化"
+  },
+  {
+   "id": "rm581",
+   "c": "cm2",
+   "e": "volatile vapor pressure",
+   "j": "揮発分の蒸気圧"
+  },
+  {
+   "id": "rm582",
+   "c": "cm2",
+   "e": "toughened epoxy",
+   "j": "強靭化エポキシ"
+  },
+  {
+   "id": "rm583",
+   "c": "cm2",
+   "e": "epoxy matrix",
+   "j": "エポキシマトリックス"
+  },
+  {
+   "id": "rm584",
+   "c": "cm2",
+   "e": "matrix material",
+   "j": "マトリックス材料"
+  },
+  {
+   "id": "rm585",
+   "c": "cm2",
+   "e": "polymer composites",
+   "j": "高分子複合材料"
+  },
+  {
+   "id": "rm586",
+   "c": "cm2",
+   "e": "thermal mechanical analysis",
+   "j": "熱機械分析"
+  },
+  {
+   "id": "rm587",
+   "c": "cm2",
+   "e": "usage temperature",
+   "j": "使用温度"
+  },
+  {
+   "id": "rm588",
+   "c": "cm2",
+   "e": "maximum usage temperature",
+   "j": "最高使用温度"
+  },
+  {
+   "id": "rm589",
+   "c": "cm2",
+   "e": "moisture absorption",
+   "j": "吸湿"
+  },
+  {
+   "id": "rm590",
+   "c": "cm2",
+   "e": "moisture content",
+   "j": "含水率"
+  },
+  {
+   "id": "rm591",
+   "c": "cm2",
+   "e": "relative humidity",
+   "j": "相対湿度"
+  },
+  {
+   "id": "rm592",
+   "c": "cm2",
+   "e": "absorbed moisture",
+   "j": "吸収した水分"
+  },
+  {
+   "id": "rm593",
+   "c": "cm2",
+   "e": "temperature and moisture",
+   "j": "温度と水分"
+  },
+  {
+   "id": "rm594",
+   "c": "cm3",
+   "e": "composite fabrication processes",
+   "j": "複合材料の成形プロセス"
+  },
+  {
+   "id": "rm595",
+   "c": "cm3",
+   "e": "processing science of polymer matrix composites",
+   "j": "高分子基複合材料の成形加工科学"
+  },
+  {
+   "id": "rm596",
+   "c": "cm3",
+   "e": "manufacturing process",
+   "j": "製造プロセス"
+  },
+  {
+   "id": "rm597",
+   "c": "cm3",
+   "e": "process control",
+   "j": "プロセス制御"
+  },
+  {
+   "id": "rm598",
+   "c": "cm3",
+   "e": "fabrication tooling",
+   "j": "成形用型・治工具"
+  },
+  {
+   "id": "rm599",
+   "c": "cm3",
+   "e": "prepreg lay-up",
+   "j": "プリプレグ積層"
+  },
+  {
+   "id": "rm600",
+   "c": "cm3",
+   "e": "hand lay-up",
+   "j": "ハンドレイアップ"
+  },
+  {
+   "id": "rm601",
+   "c": "cm3",
+   "e": "wet lay-up",
+   "j": "ウェットレイアップ"
+  },
+  {
+   "id": "rm602",
+   "c": "cm3",
+   "e": "filament winding",
+   "j": "フィラメントワインディング"
+  },
+  {
+   "id": "rm603",
+   "c": "cm3",
+   "e": "wet winding",
+   "j": "ウェットワインディング"
+  },
+  {
+   "id": "rm604",
+   "c": "cm3",
+   "e": "automated tape laying",
+   "j": "自動テープ積層"
+  },
+  {
+   "id": "rm605",
+   "c": "cm3",
+   "e": "fiber placement",
+   "j": "ファイバープレースメント"
+  },
+  {
+   "id": "rm606",
+   "c": "cm3",
+   "e": "resin transfer molding",
+   "j": "樹脂トランスファー成形"
+  },
+  {
+   "id": "rm607",
+   "c": "cm3",
+   "e": "vacuum-assisted resin transfer molding",
+   "j": "真空補助樹脂トランスファー成形"
+  },
+  {
+   "id": "rm608",
+   "c": "cm3",
+   "e": "resin film infusion",
+   "j": "レジンフィルムインフュージョン"
+  },
+  {
+   "id": "rm609",
+   "c": "cm3",
+   "e": "reaction injection molding",
+   "j": "反応射出成形"
+  },
+  {
+   "id": "rm610",
+   "c": "cm3",
+   "e": "structural reaction injection molding",
+   "j": "構造反応射出成形"
+  },
+  {
+   "id": "rm611",
+   "c": "cm3",
+   "e": "injection molding",
+   "j": "射出成形"
+  },
+  {
+   "id": "rm612",
+   "c": "cm3",
+   "e": "compression molding",
+   "j": "圧縮成形"
+  },
+  {
+   "id": "rm613",
+   "c": "cm3",
+   "e": "sheet molding compound",
+   "j": "シートモールディングコンパウンド"
+  },
+  {
+   "id": "rm614",
+   "c": "cm3",
+   "e": "bulk molding compound",
+   "j": "バルクモールディングコンパウンド"
+  },
+  {
+   "id": "rm615",
+   "c": "cm3",
+   "e": "liquid molding processes",
+   "j": "液状成形プロセス"
+  },
+  {
+   "id": "rm616",
+   "c": "cm3",
+   "e": "matched die molds",
+   "j": "対向金型"
+  },
+  {
+   "id": "rm617",
+   "c": "cm3",
+   "e": "heated platen press",
+   "j": "加熱プラテンプレス"
+  },
+  {
+   "id": "rm618",
+   "c": "cm3",
+   "e": "autoclave curing",
+   "j": "オートクレーブ成形"
+  },
+  {
+   "id": "rm619",
+   "c": "cm3",
+   "e": "applied autoclave pressure",
+   "j": "付加オートクレーブ圧力"
+  },
+  {
+   "id": "rm620",
+   "c": "cm3",
+   "e": "vacuum bag pressure",
+   "j": "真空バッグ圧力"
+  },
+  {
+   "id": "rm621",
+   "c": "cm3",
+   "e": "vacuum bag",
+   "j": "真空バッグ"
+  },
+  {
+   "id": "rm622",
+   "c": "cm3",
+   "e": "caul plate",
+   "j": "キャルプレート"
+  },
+  {
+   "id": "rm623",
+   "c": "cm3",
+   "e": "peel ply",
+   "j": "ピールプライ"
+  },
+  {
+   "id": "rm624",
+   "c": "cm3",
+   "e": "ply collation",
+   "j": "プライの積層・集積"
+  },
+  {
+   "id": "rm625",
+   "c": "cm3",
+   "e": "entrapped air",
+   "j": "巻き込み空気"
+  },
+  {
+   "id": "rm626",
+   "c": "cm3",
+   "e": "void formation",
+   "j": "ボイド形成"
+  },
+  {
+   "id": "rm627",
+   "c": "cm3",
+   "e": "voids and porosity",
+   "j": "ボイドと気孔"
+  },
+  {
+   "id": "rm628",
+   "c": "cm3",
+   "e": "excess resin",
+   "j": "余剰樹脂"
+  },
+  {
+   "id": "rm629",
+   "c": "cm3",
+   "e": "resin injection",
+   "j": "樹脂注入"
+  },
+  {
+   "id": "rm630",
+   "c": "cm3",
+   "e": "hot melt impregnation",
+   "j": "ホットメルト含浸"
+  },
+  {
+   "id": "rm631",
+   "c": "cm3",
+   "e": "tool surface",
+   "j": "型表面"
+  },
+  {
+   "id": "rm632",
+   "c": "cm3",
+   "e": "cured part",
+   "j": "硬化後の部品"
+  },
+  {
+   "id": "rm633",
+   "c": "cm3",
+   "e": "removed from the mandrel",
+   "j": "マンドレルから取り外す"
+  },
+  {
+   "id": "rm634",
+   "c": "cm3",
+   "e": "machining and assembly",
+   "j": "機械加工と組立"
+  },
+  {
+   "id": "rm635",
+   "c": "cm3",
+   "e": "abrasive water jet",
+   "j": "アブレイシブウォータージェット"
+  },
+  {
+   "id": "rm636",
+   "c": "cm3",
+   "e": "nondestructive inspection",
+   "j": "非破壊検査"
+  },
+  {
+   "id": "rm637",
+   "c": "cm4",
+   "e": "laminate stacking sequence",
+   "j": "積層構成"
+  },
+  {
+   "id": "rm638",
+   "c": "cm4",
+   "e": "stacking sequence",
+   "j": "積層順序"
+  },
+  {
+   "id": "rm639",
+   "c": "cm4",
+   "e": "laminate thickness",
+   "j": "積層板厚さ"
+  },
+  {
+   "id": "rm640",
+   "c": "cm4",
+   "e": "ply thickness",
+   "j": "プライ厚さ"
+  },
+  {
+   "id": "rm641",
+   "c": "cm4",
+   "e": "number of plies",
+   "j": "プライ数"
+  },
+  {
+   "id": "rm642",
+   "c": "cm4",
+   "e": "number of layers",
+   "j": "層数"
+  },
+  {
+   "id": "rm643",
+   "c": "cm4",
+   "e": "symmetric laminates",
+   "j": "対称積層板"
+  },
+  {
+   "id": "rm644",
+   "c": "cm4",
+   "e": "balanced and symmetric laminate",
+   "j": "均衡対称積層板"
+  },
+  {
+   "id": "rm645",
+   "c": "cm4",
+   "e": "quasi-isotropic laminate",
+   "j": "擬似等方性積層板"
+  },
+  {
+   "id": "rm646",
+   "c": "cm4",
+   "e": "classical lamination theory",
+   "j": "古典積層理論"
+  },
+  {
+   "id": "rm647",
+   "c": "cm4",
+   "e": "lamination theory",
+   "j": "積層理論"
+  },
+  {
+   "id": "rm648",
+   "c": "cm4",
+   "e": "unidirectional ply",
+   "j": "一方向プライ"
+  },
+  {
+   "id": "rm649",
+   "c": "cm4",
+   "e": "unidirectional composite",
+   "j": "一方向複合材料"
+  },
+  {
+   "id": "rm650",
+   "c": "cm4",
+   "e": "unidirectional laminate",
+   "j": "一方向積層板"
+  },
+  {
+   "id": "rm651",
+   "c": "cm4",
+   "e": "composite laminate",
+   "j": "複合材料積層板"
+  },
+  {
+   "id": "rm652",
+   "c": "cm4",
+   "e": "plane of the laminate",
+   "j": "積層板の面内"
+  },
+  {
+   "id": "rm653",
+   "c": "cm4",
+   "e": "thickness of the laminate",
+   "j": "積層板の厚さ"
+  },
+  {
+   "id": "rm654",
+   "c": "cm4",
+   "e": "strength of the laminate",
+   "j": "積層板の強度"
+  },
+  {
+   "id": "rm655",
+   "c": "cm4",
+   "e": "extensional and bending stiffnesses",
+   "j": "引張・曲げ剛性"
+  },
+  {
+   "id": "rm656",
+   "c": "cm4",
+   "e": "stiffness coefficients",
+   "j": "剛性係数"
+  },
+  {
+   "id": "rm657",
+   "c": "cm4",
+   "e": "principal material coordinates",
+   "j": "材料主軸座標"
+  },
+  {
+   "id": "rm658",
+   "c": "cm4",
+   "e": "principal material axes",
+   "j": "材料主軸"
+  },
+  {
+   "id": "rm659",
+   "c": "cm4",
+   "e": "material axes",
+   "j": "材料軸"
+  },
+  {
+   "id": "rm660",
+   "c": "cm4",
+   "e": "coordinate system",
+   "j": "座標系"
+  },
+  {
+   "id": "rm661",
+   "c": "cm4",
+   "e": "reference plane",
+   "j": "基準面"
+  },
+  {
+   "id": "rm662",
+   "c": "cm4",
+   "e": "plane stress state",
+   "j": "平面応力状態"
+  },
+  {
+   "id": "rm663",
+   "c": "cm4",
+   "e": "constitutive equations",
+   "j": "構成式"
+  },
+  {
+   "id": "rm664",
+   "c": "cm4",
+   "e": "state of stress",
+   "j": "応力状態"
+  },
+  {
+   "id": "rm665",
+   "c": "cm4",
+   "e": "stress state",
+   "j": "応力状態"
+  },
+  {
+   "id": "rm666",
+   "c": "cm4",
+   "e": "forces and moments",
+   "j": "力とモーメント"
+  },
+  {
+   "id": "rm667",
+   "c": "cm4",
+   "e": "interlaminar stresses",
+   "j": "層間応力"
+  },
+  {
+   "id": "rm668",
+   "c": "cm4",
+   "e": "interlaminar free-edge stresses",
+   "j": "層間自由端応力"
+  },
+  {
+   "id": "rm669",
+   "c": "cm4",
+   "e": "free edge",
+   "j": "自由端"
+  },
+  {
+   "id": "rm670",
+   "c": "cm4",
+   "e": "edge delamination",
+   "j": "端部層間はく離"
+  },
+  {
+   "id": "rm671",
+   "c": "cm4",
+   "e": "in-plane shear modulus",
+   "j": "面内せん断弾性率"
+  },
+  {
+   "id": "rm672",
+   "c": "cm4",
+   "e": "transverse shear",
+   "j": "横せん断"
+  },
+  {
+   "id": "rm673",
+   "c": "cm4",
+   "e": "transverse modulus",
+   "j": "横弾性率"
+  },
+  {
+   "id": "rm674",
+   "c": "cm4",
+   "e": "shear modulus",
+   "j": "せん断弾性率"
+  },
+  {
+   "id": "rm675",
+   "c": "cm4",
+   "e": "shear stiffness",
+   "j": "せん断剛性"
+  },
+  {
+   "id": "rm676",
+   "c": "cm4",
+   "e": "bending stiffness",
+   "j": "曲げ剛性"
+  },
+  {
+   "id": "rm677",
+   "c": "cm4",
+   "e": "tensile modulus",
+   "j": "引張弾性率"
+  },
+  {
+   "id": "rm678",
+   "c": "cm4",
+   "e": "elastic constants",
+   "j": "弾性定数"
+  },
+  {
+   "id": "rm679",
+   "c": "cm4",
+   "e": "elastic properties",
+   "j": "弾性特性"
+  },
+  {
+   "id": "rm680",
+   "c": "cm4",
+   "e": "Poisson's ratio",
+   "j": "ポアソン比"
+  },
+  {
+   "id": "rm681",
+   "c": "cm4",
+   "e": "Hooke's law",
+   "j": "フックの法則"
+  },
+  {
+   "id": "rm682",
+   "c": "cm5",
+   "e": "tensile strength",
+   "j": "引張強さ"
+  },
+  {
+   "id": "rm683",
+   "c": "cm5",
+   "e": "compression strength",
+   "j": "圧縮強さ"
+  },
+  {
+   "id": "rm684",
+   "c": "cm5",
+   "e": "interlaminar shear strength",
+   "j": "層間せん断強さ"
+  },
+  {
+   "id": "rm685",
+   "c": "cm5",
+   "e": "in-plane shear strength",
+   "j": "面内せん断強さ"
+  },
+  {
+   "id": "rm686",
+   "c": "cm5",
+   "e": "bearing strength",
+   "j": "ベアリング強さ"
+  },
+  {
+   "id": "rm687",
+   "c": "cm5",
+   "e": "bearing stress",
+   "j": "ベアリング応力"
+  },
+  {
+   "id": "rm688",
+   "c": "cm5",
+   "e": "lap shear strength",
+   "j": "ラップせん断強さ"
+  },
+  {
+   "id": "rm689",
+   "c": "cm5",
+   "e": "static strength",
+   "j": "静的強度"
+  },
+  {
+   "id": "rm690",
+   "c": "cm5",
+   "e": "residual strength",
+   "j": "残存強度"
+  },
+  {
+   "id": "rm691",
+   "c": "cm5",
+   "e": "residual strength curve",
+   "j": "残存強度曲線"
+  },
+  {
+   "id": "rm692",
+   "c": "cm5",
+   "e": "material strength",
+   "j": "材料強度"
+  },
+  {
+   "id": "rm693",
+   "c": "cm5",
+   "e": "laminate strength",
+   "j": "積層板強度"
+  },
+  {
+   "id": "rm694",
+   "c": "cm5",
+   "e": "composite strength",
+   "j": "複合材料強度"
+  },
+  {
+   "id": "rm695",
+   "c": "cm5",
+   "e": "failure criteria",
+   "j": "破壊基準"
+  },
+  {
+   "id": "rm696",
+   "c": "cm5",
+   "e": "maximum stress criterion",
+   "j": "最大応力説"
+  },
+  {
+   "id": "rm697",
+   "c": "cm5",
+   "e": "maximum strain",
+   "j": "最大ひずみ"
+  },
+  {
+   "id": "rm698",
+   "c": "cm5",
+   "e": "maximum shear stress",
+   "j": "最大せん断応力"
+  },
+  {
+   "id": "rm699",
+   "c": "cm5",
+   "e": "stress criterion",
+   "j": "応力基準"
+  },
+  {
+   "id": "rm700",
+   "c": "cm5",
+   "e": "failure strain",
+   "j": "破断ひずみ"
+  },
+  {
+   "id": "rm701",
+   "c": "cm5",
+   "e": "failure stress",
+   "j": "破壊応力"
+  },
+  {
+   "id": "rm702",
+   "c": "cm5",
+   "e": "failure modes",
+   "j": "破壊モード"
+  },
+  {
+   "id": "rm703",
+   "c": "cm5",
+   "e": "mode of failure",
+   "j": "破壊の様式"
+  },
+  {
+   "id": "rm704",
+   "c": "cm5",
+   "e": "failure mechanisms",
+   "j": "破壊機構"
+  },
+  {
+   "id": "rm705",
+   "c": "cm5",
+   "e": "tension and compression",
+   "j": "引張と圧縮"
+  },
+  {
+   "id": "rm706",
+   "c": "cm5",
+   "e": "tensile and compressive",
+   "j": "引張および圧縮の"
+  },
+  {
+   "id": "rm707",
+   "c": "cm5",
+   "e": "tensile failure",
+   "j": "引張破壊"
+  },
+  {
+   "id": "rm708",
+   "c": "cm5",
+   "e": "transverse tension",
+   "j": "横方向引張"
+  },
+  {
+   "id": "rm709",
+   "c": "cm5",
+   "e": "uniaxial tension",
+   "j": "一軸引張"
+  },
+  {
+   "id": "rm710",
+   "c": "cm5",
+   "e": "stress concentration factor",
+   "j": "応力集中係数"
+  },
+  {
+   "id": "rm711",
+   "c": "cm5",
+   "e": "stress level",
+   "j": "応力レベル"
+  },
+  {
+   "id": "rm712",
+   "c": "cm5",
+   "e": "applied stress",
+   "j": "負荷応力"
+  },
+  {
+   "id": "rm713",
+   "c": "cm5",
+   "e": "stress transfer",
+   "j": "応力伝達"
+  },
+  {
+   "id": "rm714",
+   "c": "cm5",
+   "e": "load path",
+   "j": "荷重経路"
+  },
+  {
+   "id": "rm715",
+   "c": "cm5",
+   "e": "load redistribution",
+   "j": "荷重の再配分"
+  },
+  {
+   "id": "rm716",
+   "c": "cm5",
+   "e": "limit load",
+   "j": "限界荷重"
+  },
+  {
+   "id": "rm717",
+   "c": "cm5",
+   "e": "ultimate load",
+   "j": "終局荷重"
+  },
+  {
+   "id": "rm718",
+   "c": "cm5",
+   "e": "design limit load",
+   "j": "設計限界荷重"
+  },
+  {
+   "id": "rm719",
+   "c": "cm5",
+   "e": "design ultimate load",
+   "j": "設計終局荷重"
+  },
+  {
+   "id": "rm720",
+   "c": "cm5",
+   "e": "margin of safety",
+   "j": "安全余裕"
+  },
+  {
+   "id": "rm721",
+   "c": "cm5",
+   "e": "probability of failure",
+   "j": "破壊確率"
+  },
+  {
+   "id": "rm722",
+   "c": "cm5",
+   "e": "Weibull shape parameter",
+   "j": "ワイブル形状パラメータ"
+  },
+  {
+   "id": "rm723",
+   "c": "cm5",
+   "e": "Weibull distribution",
+   "j": "ワイブル分布"
+  },
+  {
+   "id": "rm724",
+   "c": "cm5",
+   "e": "two-parameter Weibull",
+   "j": "2母数ワイブル"
+  },
+  {
+   "id": "rm725",
+   "c": "cm5",
+   "e": "design allowables",
+   "j": "設計許容値"
+  },
+  {
+   "id": "rm726",
+   "c": "cm5",
+   "e": "effects of variability",
+   "j": "ばらつきの影響"
+  },
+  {
+   "id": "rm727",
+   "c": "cm6",
+   "e": "damage resistance",
+   "j": "損傷抵抗"
+  },
+  {
+   "id": "rm728",
+   "c": "cm6",
+   "e": "durability and damage tolerance",
+   "j": "耐久性と損傷許容性"
+  },
+  {
+   "id": "rm729",
+   "c": "cm6",
+   "e": "impact damage",
+   "j": "衝撃損傷"
+  },
+  {
+   "id": "rm730",
+   "c": "cm6",
+   "e": "barely visible impact damage",
+   "j": "目視困難な衝撃損傷（BVID）"
+  },
+  {
+   "id": "rm731",
+   "c": "cm6",
+   "e": "low-velocity impact damage",
+   "j": "低速衝撃損傷"
+  },
+  {
+   "id": "rm732",
+   "c": "cm6",
+   "e": "low velocity impact",
+   "j": "低速衝撃"
+  },
+  {
+   "id": "rm733",
+   "c": "cm6",
+   "e": "impact energy",
+   "j": "衝撃エネルギー"
+  },
+  {
+   "id": "rm734",
+   "c": "cm6",
+   "e": "impact resistance",
+   "j": "耐衝撃性"
+  },
+  {
+   "id": "rm735",
+   "c": "cm6",
+   "e": "compression after impact",
+   "j": "衝撃後圧縮"
+  },
+  {
+   "id": "rm736",
+   "c": "cm6",
+   "e": "compression strength after impact",
+   "j": "衝撃後圧縮強さ"
+  },
+  {
+   "id": "rm737",
+   "c": "cm6",
+   "e": "susceptible to impact damage",
+   "j": "衝撃損傷を受けやすい"
+  },
+  {
+   "id": "rm738",
+   "c": "cm6",
+   "e": "resistance to impact damage",
+   "j": "衝撃損傷への抵抗"
+  },
+  {
+   "id": "rm739",
+   "c": "cm6",
+   "e": "damage growth",
+   "j": "損傷成長"
+  },
+  {
+   "id": "rm740",
+   "c": "cm6",
+   "e": "damage growth under cyclic loading",
+   "j": "繰返し荷重下での損傷成長"
+  },
+  {
+   "id": "rm741",
+   "c": "cm6",
+   "e": "damage accumulation",
+   "j": "損傷蓄積"
+  },
+  {
+   "id": "rm742",
+   "c": "cm6",
+   "e": "damage mechanisms",
+   "j": "損傷機構"
+  },
+  {
+   "id": "rm743",
+   "c": "cm6",
+   "e": "damage zone",
+   "j": "損傷域"
+  },
+  {
+   "id": "rm744",
+   "c": "cm6",
+   "e": "matrix cracks",
+   "j": "マトリックスき裂"
+  },
+  {
+   "id": "rm745",
+   "c": "cm6",
+   "e": "matrix microcracking",
+   "j": "マトリックスの微小き裂"
+  },
+  {
+   "id": "rm746",
+   "c": "cm6",
+   "e": "matrix damage",
+   "j": "マトリックス損傷"
+  },
+  {
+   "id": "rm747",
+   "c": "cm6",
+   "e": "cracks and delaminations",
+   "j": "き裂とはく離"
+  },
+  {
+   "id": "rm748",
+   "c": "cm6",
+   "e": "delamination growth",
+   "j": "層間はく離の進展"
+  },
+  {
+   "id": "rm749",
+   "c": "cm6",
+   "e": "delaminations can occur",
+   "j": "層間はく離が生じうる"
+  },
+  {
+   "id": "rm750",
+   "c": "cm6",
+   "e": "transverse-ply cracking",
+   "j": "横方向プライのき裂"
+  },
+  {
+   "id": "rm751",
+   "c": "cm6",
+   "e": "crack spacing",
+   "j": "き裂間隔"
+  },
+  {
+   "id": "rm752",
+   "c": "cm6",
+   "e": "crack length",
+   "j": "き裂長さ"
+  },
+  {
+   "id": "rm753",
+   "c": "cm6",
+   "e": "crack plane",
+   "j": "き裂面"
+  },
+  {
+   "id": "rm754",
+   "c": "cm6",
+   "e": "crack coupling",
+   "j": "き裂の連成"
+  },
+  {
+   "id": "rm755",
+   "c": "cm6",
+   "e": "fracture mechanics",
+   "j": "破壊力学"
+  },
+  {
+   "id": "rm756",
+   "c": "cm6",
+   "e": "application of fracture mechanics",
+   "j": "破壊力学の適用"
+  },
+  {
+   "id": "rm757",
+   "c": "cm6",
+   "e": "strain-energy release rate",
+   "j": "ひずみエネルギー解放率"
+  },
+  {
+   "id": "rm758",
+   "c": "cm6",
+   "e": "stored elastic energy",
+   "j": "蓄積された弾性エネルギー"
+  },
+  {
+   "id": "rm759",
+   "c": "cm6",
+   "e": "fracture energies",
+   "j": "破壊エネルギー"
+  },
+  {
+   "id": "rm760",
+   "c": "cm6",
+   "e": "composite toughness",
+   "j": "複合材料の靭性"
+  },
+  {
+   "id": "rm761",
+   "c": "cm6",
+   "e": "notch sensitivity",
+   "j": "切欠き感受性"
+  },
+  {
+   "id": "rm762",
+   "c": "cm6",
+   "e": "fatigue life",
+   "j": "疲労寿命"
+  },
+  {
+   "id": "rm763",
+   "c": "cm6",
+   "e": "fatigue strength",
+   "j": "疲労強度"
+  },
+  {
+   "id": "rm764",
+   "c": "cm6",
+   "e": "fatigue failure",
+   "j": "疲労破壊"
+  },
+  {
+   "id": "rm765",
+   "c": "cm6",
+   "e": "fatigue loading",
+   "j": "疲労負荷"
+  },
+  {
+   "id": "rm766",
+   "c": "cm6",
+   "e": "fatigue testing",
+   "j": "疲労試験"
+  },
+  {
+   "id": "rm767",
+   "c": "cm6",
+   "e": "fatigue damage",
+   "j": "疲労損傷"
+  },
+  {
+   "id": "rm768",
+   "c": "cm6",
+   "e": "fatigue behaviour",
+   "j": "疲労挙動"
+  },
+  {
+   "id": "rm769",
+   "c": "cm6",
+   "e": "fatigue response",
+   "j": "疲労応答"
+  },
+  {
+   "id": "rm770",
+   "c": "cm6",
+   "e": "fatigue properties",
+   "j": "疲労特性"
+  },
+  {
+   "id": "rm771",
+   "c": "cm6",
+   "e": "fatigue critical",
+   "j": "疲労上重要な"
+  },
+  {
+   "id": "rm772",
+   "c": "cm6",
+   "e": "number of cycles",
+   "j": "サイクル数"
+  },
+  {
+   "id": "rm773",
+   "c": "cm6",
+   "e": "static and fatigue",
+   "j": "静的および疲労"
+  },
+  {
+   "id": "rm774",
+   "c": "cm6",
+   "e": "creep rate",
+   "j": "クリープ速度"
+  },
+  {
+   "id": "rm775",
+   "c": "cm6",
+   "e": "creep behaviour",
+   "j": "クリープ挙動"
+  },
+  {
+   "id": "rm776",
+   "c": "cm6",
+   "e": "acoustic emission",
+   "j": "アコースティックエミッション"
+  },
+  {
+   "id": "rm777",
+   "c": "cm6",
+   "e": "stress range",
+   "j": "応力範囲"
+  },
+  {
+   "id": "rm778",
+   "c": "cm7",
+   "e": "interfacial bond strength",
+   "j": "界面結合強さ"
+  },
+  {
+   "id": "rm779",
+   "c": "cm7",
+   "e": "matrix bond strength",
+   "j": "マトリックスとの結合強さ"
+  },
+  {
+   "id": "rm780",
+   "c": "cm7",
+   "e": "interfacial coatings",
+   "j": "界面コーティング"
+  },
+  {
+   "id": "rm781",
+   "c": "cm7",
+   "e": "matrix and interface",
+   "j": "マトリックスと界面"
+  },
+  {
+   "id": "rm782",
+   "c": "cm7",
+   "e": "fibers and matrix",
+   "j": "繊維とマトリックス"
+  },
+  {
+   "id": "rm783",
+   "c": "cm7",
+   "e": "fiber and resin",
+   "j": "繊維と樹脂"
+  },
+  {
+   "id": "rm784",
+   "c": "cm7",
+   "e": "stress in the matrix",
+   "j": "マトリックス中の応力"
+  },
+  {
+   "id": "rm785",
+   "c": "cm7",
+   "e": "stiffness of the matrix",
+   "j": "マトリックスの剛性"
+  },
+  {
+   "id": "rm786",
+   "c": "cm7",
+   "e": "failure of the matrix",
+   "j": "マトリックスの破壊"
+  },
+  {
+   "id": "rm787",
+   "c": "cm7",
+   "e": "failure of the fibers",
+   "j": "繊維の破壊"
+  },
+  {
+   "id": "rm788",
+   "c": "cm7",
+   "e": "strength of the fibre",
+   "j": "繊維の強さ"
+  },
+  {
+   "id": "rm789",
+   "c": "cm7",
+   "e": "matrix yield stress",
+   "j": "マトリックス降伏応力"
+  },
+  {
+   "id": "rm790",
+   "c": "cm7",
+   "e": "fiber volume fraction",
+   "j": "繊維体積率"
+  },
+  {
+   "id": "rm791",
+   "c": "cm7",
+   "e": "efficiency factor",
+   "j": "効率係数"
+  },
+  {
+   "id": "rm792",
+   "c": "cm7",
+   "e": "coefficient of thermal expansion",
+   "j": "熱膨張係数"
+  },
+  {
+   "id": "rm793",
+   "c": "cm7",
+   "e": "residual stresses",
+   "j": "残留応力"
+  },
+  {
+   "id": "rm794",
+   "c": "cm7",
+   "e": "degree of anisotropy",
+   "j": "異方性の程度"
+  },
+  {
+   "id": "rm795",
+   "c": "cm7",
+   "e": "planes of weakness",
+   "j": "弱面"
+  },
+  {
+   "id": "rm796",
+   "c": "cm7",
+   "e": "level of stress",
+   "j": "応力レベル"
+  },
+  {
+   "id": "rm797",
+   "c": "cm7",
+   "e": "share of the load",
+   "j": "荷重の分担"
+  },
+  {
+   "id": "rm798",
+   "c": "cm8",
+   "e": "bonded joints",
+   "j": "接着継手"
+  },
+  {
+   "id": "rm799",
+   "c": "cm8",
+   "e": "bonded joint design",
+   "j": "接着継手設計"
+  },
+  {
+   "id": "rm800",
+   "c": "cm8",
+   "e": "adhesively bonded joints",
+   "j": "接着接合継手"
+  },
+  {
+   "id": "rm801",
+   "c": "cm8",
+   "e": "adhesive bonding",
+   "j": "接着接合"
+  },
+  {
+   "id": "rm802",
+   "c": "cm8",
+   "e": "adhesive joints",
+   "j": "接着継手"
+  },
+  {
+   "id": "rm803",
+   "c": "cm8",
+   "e": "adhesive bond",
+   "j": "接着結合"
+  },
+  {
+   "id": "rm804",
+   "c": "cm8",
+   "e": "adhesive film",
+   "j": "接着フィルム"
+  },
+  {
+   "id": "rm805",
+   "c": "cm8",
+   "e": "film adhesives",
+   "j": "フィルム接着剤"
+  },
+  {
+   "id": "rm806",
+   "c": "cm8",
+   "e": "epoxy film adhesives",
+   "j": "エポキシフィルム接着剤"
+  },
+  {
+   "id": "rm807",
+   "c": "cm8",
+   "e": "paste adhesives",
+   "j": "ペースト接着剤"
+  },
+  {
+   "id": "rm808",
+   "c": "cm8",
+   "e": "adhesive shear stress-strain",
+   "j": "接着剤のせん断応力‒ひずみ"
+  },
+  {
+   "id": "rm809",
+   "c": "cm8",
+   "e": "mechanically fastened joints",
+   "j": "機械的締結継手"
+  },
+  {
+   "id": "rm810",
+   "c": "cm8",
+   "e": "mechanical fastening",
+   "j": "機械的締結"
+  },
+  {
+   "id": "rm811",
+   "c": "cm8",
+   "e": "mechanical fasteners",
+   "j": "機械式ファスナー"
+  },
+  {
+   "id": "rm812",
+   "c": "cm8",
+   "e": "fastened joints",
+   "j": "締結継手"
+  },
+  {
+   "id": "rm813",
+   "c": "cm8",
+   "e": "bolted composite joints",
+   "j": "ボルト締結複合材継手"
+  },
+  {
+   "id": "rm814",
+   "c": "cm8",
+   "e": "bolted and bonded",
+   "j": "ボルト締結と接着"
+  },
+  {
+   "id": "rm815",
+   "c": "cm8",
+   "e": "bolted joints",
+   "j": "ボルト継手"
+  },
+  {
+   "id": "rm816",
+   "c": "cm8",
+   "e": "structural joints",
+   "j": "構造継手"
+  },
+  {
+   "id": "rm817",
+   "c": "cm8",
+   "e": "composite joints",
+   "j": "複合材継手"
+  },
+  {
+   "id": "rm818",
+   "c": "cm8",
+   "e": "joint design",
+   "j": "継手設計"
+  },
+  {
+   "id": "rm819",
+   "c": "cm8",
+   "e": "joint strength",
+   "j": "継手強度"
+  },
+  {
+   "id": "rm820",
+   "c": "cm8",
+   "e": "structural behavior of joints",
+   "j": "継手の構造挙動"
+  },
+  {
+   "id": "rm821",
+   "c": "cm8",
+   "e": "single lap joint",
+   "j": "単純重ね継手"
+  },
+  {
+   "id": "rm822",
+   "c": "cm8",
+   "e": "double lap",
+   "j": "二重重ね"
+  },
+  {
+   "id": "rm823",
+   "c": "cm8",
+   "e": "scarf and stepped-lap joints",
+   "j": "スカーフおよび階段重ね継手"
+  },
+  {
+   "id": "rm824",
+   "c": "cm8",
+   "e": "lap joints",
+   "j": "重ね継手"
+  },
+  {
+   "id": "rm825",
+   "c": "cm8",
+   "e": "lap shear",
+   "j": "ラップせん断"
+  },
+  {
+   "id": "rm826",
+   "c": "cm8",
+   "e": "lap shear test",
+   "j": "ラップせん断試験"
+  },
+  {
+   "id": "rm827",
+   "c": "cm8",
+   "e": "thick adherend test",
+   "j": "厚肉被着体試験"
+  },
+  {
+   "id": "rm828",
+   "c": "cm8",
+   "e": "adherend thickness",
+   "j": "被着体厚さ"
+  },
+  {
+   "id": "rm829",
+   "c": "cm8",
+   "e": "bondline thickness",
+   "j": "接着層厚さ"
+  },
+  {
+   "id": "rm830",
+   "c": "cm8",
+   "e": "peel stresses",
+   "j": "はく離応力"
+  },
+  {
+   "id": "rm831",
+   "c": "cm8",
+   "e": "peel test",
+   "j": "はく離試験"
+  },
+  {
+   "id": "rm832",
+   "c": "cm8",
+   "e": "climbing drum peel test",
+   "j": "クライミングドラムピール試験"
+  },
+  {
+   "id": "rm833",
+   "c": "cm8",
+   "e": "surface preparation",
+   "j": "表面処理"
+  },
+  {
+   "id": "rm834",
+   "c": "cm8",
+   "e": "grit blasting",
+   "j": "グリットブラスト"
+  },
+  {
+   "id": "rm835",
+   "c": "cm8",
+   "e": "phosphoric acid anodize",
+   "j": "リン酸陽極酸化"
+  },
+  {
+   "id": "rm836",
+   "c": "cm8",
+   "e": "bond durability",
+   "j": "接着耐久性"
+  },
+  {
+   "id": "rm837",
+   "c": "cm8",
+   "e": "shear stress in the bond",
+   "j": "接着層内のせん断応力"
+  },
+  {
+   "id": "rm838",
+   "c": "cm8",
+   "e": "prior to bonding",
+   "j": "接着前に"
+  },
+  {
+   "id": "rm839",
+   "c": "cm8",
+   "e": "bonded repairs",
+   "j": "接着補修"
+  },
+  {
+   "id": "rm840",
+   "c": "cm8",
+   "e": "bolted repairs",
+   "j": "ボルト補修"
+  },
+  {
+   "id": "rm841",
+   "c": "cm8",
+   "e": "injection repairs",
+   "j": "注入補修"
+  },
+  {
+   "id": "rm842",
+   "c": "cm8",
+   "e": "repair area",
+   "j": "補修領域"
+  },
+  {
+   "id": "rm843",
+   "c": "cm8",
+   "e": "fastener hole",
+   "j": "ファスナー穴"
+  },
+  {
+   "id": "rm844",
+   "c": "cm8",
+   "e": "fastener hole defects",
+   "j": "ファスナー穴の欠陥"
+  },
+  {
+   "id": "rm845",
+   "c": "cm8",
+   "e": "hole preparation",
+   "j": "穴の加工準備"
+  },
+  {
+   "id": "rm846",
+   "c": "cm8",
+   "e": "interference-fit fasteners",
+   "j": "締まりばめファスナー"
+  },
+  {
+   "id": "rm847",
+   "c": "cm8",
+   "e": "blind fasteners",
+   "j": "ブラインドファスナー"
+  },
+  {
+   "id": "rm848",
+   "c": "cm8",
+   "e": "galvanic corrosion",
+   "j": "ガルバニック腐食"
+  },
+  {
+   "id": "rm849",
+   "c": "cm8",
+   "e": "edge of the hole",
+   "j": "穴の縁"
+  },
+  {
+   "id": "rm850",
+   "c": "cm8",
+   "e": "net section",
+   "j": "有効断面"
+  },
+  {
+   "id": "rm851",
+   "c": "cm9",
+   "e": "test methods",
+   "j": "試験方法"
+  },
+  {
+   "id": "rm852",
+   "c": "cm9",
+   "e": "mechanical property test methods",
+   "j": "機械的特性の試験方法"
+  },
+  {
+   "id": "rm853",
+   "c": "cm9",
+   "e": "property test methods",
+   "j": "特性試験方法"
+  },
+  {
+   "id": "rm854",
+   "c": "cm9",
+   "e": "test results",
+   "j": "試験結果"
+  },
+  {
+   "id": "rm855",
+   "c": "cm9",
+   "e": "test data",
+   "j": "試験データ"
+  },
+  {
+   "id": "rm856",
+   "c": "cm9",
+   "e": "test program",
+   "j": "試験計画"
+  },
+  {
+   "id": "rm857",
+   "c": "cm9",
+   "e": "shear test",
+   "j": "せん断試験"
+  },
+  {
+   "id": "rm858",
+   "c": "cm9",
+   "e": "tension test",
+   "j": "引張試験"
+  },
+  {
+   "id": "rm859",
+   "c": "cm9",
+   "e": "compression testing",
+   "j": "圧縮試験"
+  },
+  {
+   "id": "rm860",
+   "c": "cm9",
+   "e": "flatwise tension test",
+   "j": "フラットワイズ引張試験"
+  },
+  {
+   "id": "rm861",
+   "c": "cm9",
+   "e": "short beam shear",
+   "j": "ショートビームせん断"
+  },
+  {
+   "id": "rm862",
+   "c": "cm9",
+   "e": "Iosipescu shear test",
+   "j": "イオシペスクせん断試験"
+  },
+  {
+   "id": "rm863",
+   "c": "cm9",
+   "e": "strain gages",
+   "j": "ひずみゲージ"
+  },
+  {
+   "id": "rm864",
+   "c": "cm9",
+   "e": "gauge length",
+   "j": "標点距離"
+  },
+  {
+   "id": "rm865",
+   "c": "cm9",
+   "e": "building block approach",
+   "j": "ビルディングブロック手法"
+  },
+  {
+   "id": "rm866",
+   "c": "cm9",
+   "e": "building block test",
+   "j": "ビルディングブロック試験"
+  },
+  {
+   "id": "rm867",
+   "c": "cm9",
+   "e": "full scale substantiation testing",
+   "j": "実大実証試験"
+  },
+  {
+   "id": "rm868",
+   "c": "cm9",
+   "e": "element tests",
+   "j": "要素試験"
+  },
+  {
+   "id": "rm869",
+   "c": "cm9",
+   "e": "visual inspection",
+   "j": "目視検査"
+  },
+  {
+   "id": "rm870",
+   "c": "cm9",
+   "e": "ultrasonic inspection",
+   "j": "超音波探傷検査"
+  },
+  {
+   "id": "rm871",
+   "c": "cm9",
+   "e": "pulse echo",
+   "j": "パルスエコー"
+  },
+  {
+   "id": "rm872",
+   "c": "cm9",
+   "e": "nondestructive testing",
+   "j": "非破壊検査（試験）"
+  },
+  {
+   "id": "rm873",
+   "c": "cm9",
+   "e": "inspection methods",
+   "j": "検査方法"
+  },
+  {
+   "id": "rm874",
+   "c": "cm9",
+   "e": "quality control",
+   "j": "品質管理"
+  },
+  {
+   "id": "rm875",
+   "c": "cm9",
+   "e": "quality assurance",
+   "j": "品質保証"
+  },
+  {
+   "id": "rm876",
+   "c": "cm9",
+   "e": "control of production",
+   "j": "生産管理"
+  },
+  {
+   "id": "rm877",
+   "c": "cm9",
+   "e": "materials and processes",
+   "j": "材料とプロセス"
+  },
+  {
+   "id": "rm878",
+   "c": "cm9",
+   "e": "physical and mechanical",
+   "j": "物理的・機械的な"
+  },
+  {
+   "id": "rm879",
+   "c": "cm9",
+   "e": "composite mechanical properties",
+   "j": "複合材料の機械的特性"
+  },
+  {
+   "id": "rm880",
+   "c": "cm9",
+   "e": "mechanical property",
+   "j": "機械的特性"
+  },
+  {
+   "id": "rm881",
+   "c": "cm9",
+   "e": "material property",
+   "j": "材料特性"
+  },
+  {
+   "id": "rm882",
+   "c": "cm9",
+   "e": "measured values",
+   "j": "測定値"
+  },
+  {
+   "id": "rm883",
+   "c": "cm9",
+   "e": "data sets",
+   "j": "データセット"
+  },
+  {
+   "id": "rm884",
+   "c": "cm9",
+   "e": "agreement with experimental data",
+   "j": "実験データとの一致"
+  },
+  {
+   "id": "rm885",
+   "c": "cm9",
+   "e": "agreement with experimental results",
+   "j": "実験結果との一致"
+  },
+  {
+   "id": "rm886",
+   "c": "cm10",
+   "e": "metal matrix composites",
+   "j": "金属基複合材料"
+  },
+  {
+   "id": "rm887",
+   "c": "cm10",
+   "e": "ceramic matrix composites",
+   "j": "セラミックス基複合材料"
+  },
+  {
+   "id": "rm888",
+   "c": "cm10",
+   "e": "reinforced ceramic composites",
+   "j": "強化セラミックス複合材料"
+  },
+  {
+   "id": "rm889",
+   "c": "cm10",
+   "e": "titanium matrix composites",
+   "j": "チタン基複合材料"
+  },
+  {
+   "id": "rm890",
+   "c": "cm10",
+   "e": "aluminum matrix composites",
+   "j": "アルミニウム基複合材料"
+  },
+  {
+   "id": "rm891",
+   "c": "cm10",
+   "e": "discontinuously reinforced aluminum",
+   "j": "不連続強化アルミニウム"
+  },
+  {
+   "id": "rm892",
+   "c": "cm10",
+   "e": "chemical vapor infiltration",
+   "j": "化学気相含浸"
+  },
+  {
+   "id": "rm893",
+   "c": "cm10",
+   "e": "chemical vapor deposition",
+   "j": "化学気相堆積"
+  },
+  {
+   "id": "rm894",
+   "c": "cm10",
+   "e": "infiltration and pyrolysis",
+   "j": "含浸と熱分解"
+  },
+  {
+   "id": "rm895",
+   "c": "cm10",
+   "e": "liquid metal infiltration",
+   "j": "溶湯含浸"
+  },
+  {
+   "id": "rm896",
+   "c": "cm10",
+   "e": "liquid silicon infiltration",
+   "j": "溶融シリコン含浸"
+  },
+  {
+   "id": "rm897",
+   "c": "cm10",
+   "e": "pressure infiltration casting",
+   "j": "加圧含浸鋳造"
+  },
+  {
+   "id": "rm898",
+   "c": "cm10",
+   "e": "squeeze casting",
+   "j": "スクイズキャスティング"
+  },
+  {
+   "id": "rm899",
+   "c": "cm10",
+   "e": "stir casting",
+   "j": "撹拌鋳造"
+  },
+  {
+   "id": "rm900",
+   "c": "cm10",
+   "e": "spray deposition",
+   "j": "スプレー堆積"
+  },
+  {
+   "id": "rm901",
+   "c": "cm10",
+   "e": "powder metallurgy",
+   "j": "粉末冶金"
+  },
+  {
+   "id": "rm902",
+   "c": "cm10",
+   "e": "powder processing",
+   "j": "粉末プロセス"
+  },
+  {
+   "id": "rm903",
+   "c": "cm10",
+   "e": "vacuum hot pressing",
+   "j": "真空ホットプレス"
+  },
+  {
+   "id": "rm904",
+   "c": "cm10",
+   "e": "hot isostatic pressing",
+   "j": "熱間等方圧加圧"
+  },
+  {
+   "id": "rm905",
+   "c": "cm10",
+   "e": "diffusion bonding",
+   "j": "拡散接合"
+  },
+  {
+   "id": "rm906",
+   "c": "cm10",
+   "e": "directed metal oxidation",
+   "j": "直接金属酸化"
+  },
+  {
+   "id": "rm907",
+   "c": "cm10",
+   "e": "slurry infiltration and consolidation",
+   "j": "スラリー含浸・固化"
+  },
+  {
+   "id": "rm908",
+   "c": "cm10",
+   "e": "green tape method",
+   "j": "グリーンテープ法"
+  },
+  {
+   "id": "rm909",
+   "c": "cm10",
+   "e": "titanium matrix",
+   "j": "チタンマトリックス"
+  },
+  {
+   "id": "rm910",
+   "c": "cm10",
+   "e": "aluminum matrix",
+   "j": "アルミニウムマトリックス"
+  },
+  {
+   "id": "rm911",
+   "c": "cm10",
+   "e": "aluminum alloy",
+   "j": "アルミニウム合金"
+  },
+  {
+   "id": "rm912",
+   "c": "cm10",
+   "e": "monolithic graphite",
+   "j": "モノリシック黒鉛"
+  },
+  {
+   "id": "rm913",
+   "c": "cm10",
+   "e": "C-C composites",
+   "j": "C/C複合材料"
+  },
+  {
+   "id": "rm914",
+   "c": "cm10",
+   "e": "fiber metal laminates",
+   "j": "ファイバーメタルラミネート"
+  },
+  {
+   "id": "rm915",
+   "c": "cm10",
+   "e": "liquid metal",
+   "j": "溶融金属"
+  },
+  {
+   "id": "rm916",
+   "c": "cm10",
+   "e": "metal infiltration",
+   "j": "金属含浸"
+  },
+  {
+   "id": "rm917",
+   "c": "cm10",
+   "e": "processing temperatures",
+   "j": "処理温度"
+  },
+  {
+   "id": "rm918",
+   "c": "cm10",
+   "e": "interfacial reactions",
+   "j": "界面反応"
+  },
+  {
+   "id": "rm919",
+   "c": "cm10",
+   "e": "TMC consolidation procedures",
+   "j": "TMCの固化手順"
+  },
+  {
+   "id": "rm920",
+   "c": "cm10",
+   "e": "foil-fiber-foil",
+   "j": "箔-繊維-箔法"
+  },
+  {
+   "id": "rm921",
+   "c": "cm11",
+   "e": "design and certification considerations",
+   "j": "設計・認証上の考慮事項"
+  },
+  {
+   "id": "rm922",
+   "c": "cm11",
+   "e": "design and analysis",
+   "j": "設計と解析"
+  },
+  {
+   "id": "rm923",
+   "c": "cm11",
+   "e": "design guidelines",
+   "j": "設計指針"
+  },
+  {
+   "id": "rm924",
+   "c": "cm11",
+   "e": "design process",
+   "j": "設計プロセス"
+  },
+  {
+   "id": "rm925",
+   "c": "cm11",
+   "e": "design requirements",
+   "j": "設計要件"
+  },
+  {
+   "id": "rm926",
+   "c": "cm11",
+   "e": "design values",
+   "j": "設計値"
+  },
+  {
+   "id": "rm927",
+   "c": "cm11",
+   "e": "structural analysis",
+   "j": "構造解析"
+  },
+  {
+   "id": "rm928",
+   "c": "cm11",
+   "e": "structural efficiency",
+   "j": "構造効率"
+  },
+  {
+   "id": "rm929",
+   "c": "cm11",
+   "e": "analysis methods",
+   "j": "解析手法"
+  },
+  {
+   "id": "rm930",
+   "c": "cm11",
+   "e": "analytical methods",
+   "j": "解析的手法"
+  },
+  {
+   "id": "rm931",
+   "c": "cm11",
+   "e": "mechanics of composite materials",
+   "j": "複合材料の力学"
+  },
+  {
+   "id": "rm932",
+   "c": "cm11",
+   "e": "analysis of composite materials",
+   "j": "複合材料の解析"
+  },
+  {
+   "id": "rm933",
+   "c": "cm11",
+   "e": "aircraft structure",
+   "j": "航空機構造"
+  },
+  {
+   "id": "rm934",
+   "c": "cm11",
+   "e": "composite aircraft",
+   "j": "複合材航空機"
+  },
+  {
+   "id": "rm935",
+   "c": "cm11",
+   "e": "composite structure",
+   "j": "複合材構造"
+  },
+  {
+   "id": "rm936",
+   "c": "cm11",
+   "e": "composite components",
+   "j": "複合材部品"
+  },
+  {
+   "id": "rm937",
+   "c": "cm11",
+   "e": "sandwich structure",
+   "j": "サンドイッチ構造"
+  },
+  {
+   "id": "rm938",
+   "c": "cm11",
+   "e": "sandwich construction",
+   "j": "サンドイッチ構成"
+  },
+  {
+   "id": "rm939",
+   "c": "cm11",
+   "e": "honeycomb core",
+   "j": "ハニカムコア"
+  },
+  {
+   "id": "rm940",
+   "c": "cm11",
+   "e": "honeycomb assemblies",
+   "j": "ハニカム組立品"
+  },
+  {
+   "id": "rm941",
+   "c": "cm11",
+   "e": "foam cores",
+   "j": "フォームコア"
+  },
+  {
+   "id": "rm942",
+   "c": "cm11",
+   "e": "syntactic core",
+   "j": "シンタクティックコア"
+  },
+  {
+   "id": "rm943",
+   "c": "cm11",
+   "e": "core density",
+   "j": "コア密度"
+  },
+  {
+   "id": "rm944",
+   "c": "cm11",
+   "e": "core materials",
+   "j": "コア材"
+  },
+  {
+   "id": "rm945",
+   "c": "cm11",
+   "e": "composite skin",
+   "j": "複合材スキン"
+  },
+  {
+   "id": "rm946",
+   "c": "cm11",
+   "e": "integral cocured structure",
+   "j": "一体共硬化構造"
+  },
+  {
+   "id": "rm947",
+   "c": "cm11",
+   "e": "cocured unitized structure",
+   "j": "共硬化ユニット構造"
+  },
+  {
+   "id": "rm948",
+   "c": "cm11",
+   "e": "pressure vessel",
+   "j": "圧力容器"
+  },
+  {
+   "id": "rm949",
+   "c": "cm11",
+   "e": "space shuttle",
+   "j": "スペースシャトル"
+  },
+  {
+   "id": "rm950",
+   "c": "cm11",
+   "e": "control surface",
+   "j": "操縦翼面"
+  },
+  {
+   "id": "rm951",
+   "c": "cm11",
+   "e": "lightning strike",
+   "j": "雷撃"
+  },
+  {
+   "id": "rm952",
+   "c": "cm11",
+   "e": "environmental effects",
+   "j": "環境影響"
+  },
+  {
+   "id": "rm953",
+   "c": "cm11",
+   "e": "lessons learned",
+   "j": "教訓"
+  },
+  {
+   "id": "rm954",
+   "c": "cm11",
+   "e": "future use",
+   "j": "将来の使用"
+  },
+  {
+   "id": "rm955",
+   "c": "cm12",
+   "e": "taken into account",
+   "j": "考慮に入れる"
+  },
+  {
+   "id": "rm956",
+   "c": "cm12",
+   "e": "used to determine",
+   "j": "〜を決定するのに用いられる"
+  },
+  {
+   "id": "rm957",
+   "c": "cm12",
+   "e": "used to predict",
+   "j": "〜を予測するのに用いられる"
+  },
+  {
+   "id": "rm958",
+   "c": "cm12",
+   "e": "used to obtain",
+   "j": "〜を得るために用いられる"
+  },
+  {
+   "id": "rm959",
+   "c": "cm12",
+   "e": "used to make",
+   "j": "〜を作るのに用いられる"
+  },
+  {
+   "id": "rm960",
+   "c": "cm12",
+   "e": "used to produce",
+   "j": "〜を製造するのに用いられる"
+  },
+  {
+   "id": "rm961",
+   "c": "cm12",
+   "e": "used to fabricate",
+   "j": "〜を作製するのに用いられる"
+  },
+  {
+   "id": "rm962",
+   "c": "cm12",
+   "e": "used to provide",
+   "j": "〜を提供するために用いられる"
+  },
+  {
+   "id": "rm963",
+   "c": "cm12",
+   "e": "used to control",
+   "j": "〜を制御するのに用いられる"
+  },
+  {
+   "id": "rm964",
+   "c": "cm12",
+   "e": "used to improve",
+   "j": "〜を改善するために用いられる"
+  },
+  {
+   "id": "rm965",
+   "c": "cm12",
+   "e": "used to bond",
+   "j": "〜を接着するのに用いられる"
+  },
+  {
+   "id": "rm966",
+   "c": "cm12",
+   "e": "used in conjunction",
+   "j": "併用される"
+  },
+  {
+   "id": "rm967",
+   "c": "cm12",
+   "e": "used in the aerospace industry",
+   "j": "航空宇宙産業で用いられる"
+  },
+  {
+   "id": "rm968",
+   "c": "cm12",
+   "e": "commonly used",
+   "j": "一般的に使われる"
+  },
+  {
+   "id": "rm969",
+   "c": "cm12",
+   "e": "frequently used",
+   "j": "頻繁に使われる"
+  },
+  {
+   "id": "rm970",
+   "c": "cm12",
+   "e": "capable of making",
+   "j": "〜を作ることができる"
+  },
+  {
+   "id": "rm971",
+   "c": "cm12",
+   "e": "capable of withstanding",
+   "j": "〜に耐えうる"
+  },
+  {
+   "id": "rm972",
+   "c": "cm12",
+   "e": "difficult to process",
+   "j": "加工が難しい"
+  },
+  {
+   "id": "rm973",
+   "c": "cm12",
+   "e": "necessary to use",
+   "j": "使用する必要がある"
+  },
+  {
+   "id": "rm974",
+   "c": "cm12",
+   "e": "necessary to ensure",
+   "j": "確保するのに必要である"
+  },
+  {
+   "id": "rm975",
+   "c": "cm12",
+   "e": "common practice to use",
+   "j": "使用が一般的な慣行である"
+  },
+  {
+   "id": "rm976",
+   "c": "cm12",
+   "e": "care must be taken",
+   "j": "注意が必要である"
+  },
+  {
+   "id": "rm977",
+   "c": "cm12",
+   "e": "need to be considered",
+   "j": "考慮する必要がある"
+  },
+  {
+   "id": "rm978",
+   "c": "cm12",
+   "e": "should be considered",
+   "j": "考慮すべきである"
+  },
+  {
+   "id": "rm979",
+   "c": "cm12",
+   "e": "depending on the application",
+   "j": "用途によって"
+  },
+  {
+   "id": "rm980",
+   "c": "cm12",
+   "e": "due to the presence",
+   "j": "〜の存在による"
+  },
+  {
+   "id": "rm981",
+   "c": "cm12",
+   "e": "due to the high",
+   "j": "高い〜のため"
+  },
+  {
+   "id": "rm982",
+   "c": "cm12",
+   "e": "based on the assumption",
+   "j": "仮定に基づいて"
+  },
+  {
+   "id": "rm983",
+   "c": "cm12",
+   "e": "in terms of stresses",
+   "j": "応力で表すと"
+  },
+  {
+   "id": "rm984",
+   "c": "cm12",
+   "e": "expressed in terms of",
+   "j": "〜の形で表される"
+  },
+  {
+   "id": "rm985",
+   "c": "cm12",
+   "e": "written in the form",
+   "j": "〜の形で書かれる"
+  },
+  {
+   "id": "rm986",
+   "c": "cm12",
+   "e": "arrive at the following",
+   "j": "次式が得られる"
+  },
+  {
+   "id": "rm987",
+   "c": "cm12",
+   "e": "allow us to determine",
+   "j": "〜を決定できる"
+  },
+  {
+   "id": "rm988",
+   "c": "cm12",
+   "e": "in more detail",
+   "j": "より詳細に"
+  },
+  {
+   "id": "rm989",
+   "c": "cm12",
+   "e": "shown in figs",
+   "j": "図に示される"
+  },
+  {
+   "id": "rm990",
+   "c": "cm12",
+   "e": "function of the ratio",
+   "j": "比の関数として"
+  },
+  {
+   "id": "rm991",
+   "c": "cm12",
+   "e": "equal to zero",
+   "j": "ゼロに等しい"
+  },
+  {
+   "id": "rm992",
+   "c": "cm12",
+   "e": "period of time",
+   "j": "期間"
+  },
+  {
+   "id": "rm993",
+   "c": "cm12",
+   "e": "state of the art",
+   "j": "最新技術"
+  },
+  {
+   "id": "rm994",
+   "c": "cm12",
+   "e": "percent by weight",
+   "j": "重量パーセント"
+  },
+  {
+   "id": "rm995",
+   "c": "cm12",
+   "e": "volume percent",
+   "j": "体積パーセント"
+  },
+  {
+   "id": "rm996",
+   "c": "cm12",
+   "e": "amount of resin",
+   "j": "樹脂量"
+  },
+  {
+   "id": "rm997",
+   "c": "cm12",
+   "e": "interesting to note",
+   "j": "注目に値する"
+  },
+  {
+   "id": "rm998",
+   "c": "cm12",
+   "e": "able to predict",
+   "j": "予測できる"
+  },
+  {
+   "id": "rm999",
+   "c": "cm12",
+   "e": "effect of temperature",
+   "j": "温度の影響"
+  },
+  {
+   "id": "rm1000",
+   "c": "cm12",
+   "e": "effect of moisture",
+   "j": "水分の影響"
   }
  ],
  "reph": [

@@ -964,7 +964,7 @@ function pickR(cat, n) {
   return shuffle(ids);
 }
 function distract(item, n, key) {
-  const pool = RITEMS.filter(x => x.type === 'mean' && x.cat === item.cat && x.id !== item.id && x[key] !== item[key]);
+  const pool = RITEMS.filter(x => x.type === 'mean' && x.cat === item.cat && x.id !== item.id && x.j !== item.j && x.e !== item.e);
   const far = pool.filter(x => overlap(x.e, item.e) < 0.5);
   return sample(far.length >= n ? far : pool, n).map(x => x[key]);
 }
@@ -1029,7 +1029,7 @@ function qRReph(item) {
 let resCat = '';
 function researchView() {
   const wrap = h('div', {class: 'stack'}, topBar(), h('h1', {class: 'title'}, '研究英単語'),
-    h('p', {class: 'muted'}, '修士論文で使う英語表現を覚えます。解いた記録は、一般の英単語とは別に保存されます。'));
+    h('p', {class: 'muted'}, '修士論文と複合材料の論文で使う英語表現を覚えます。解いた記録は、一般の英単語とは別に保存されます。'));
   if (!RITEMS.length) {
     wrap.append(h('div', {class: 'card'}, h('p', null, '研究英単語のデータを読み込めませんでした。ページを開き直してください。')));
     return wrap;
@@ -1055,7 +1055,7 @@ function researchView() {
   list.append(row('', 'すべての章', '全部まとめて'));
   RD.cats.forEach(c => list.append(row(c.k, c.label, c.sub)));
   wrap.append(h('p', {class: 'eyebrow'}, '章を選ぶ'), list);
-  wrap.append(h('p', {class: 'muted small center'}, '1〜3章は例文の穴埋め、4章は英語と日本語の対応を4択で答えます。'));
+  wrap.append(h('p', {class: 'muted small center'}, '1〜3章は例文の穴埋め、4章と複合材料は英語と日本語の対応を4択で答えます。'));
   return wrap;
 }
 
